@@ -24,6 +24,7 @@
 - name: 计算化学与结构生物学
   id: compchem
   posts:
+    - 2026-12-11-MCCE4-pKa与蛋白质质子化状态预测
     - 2026-10-14-Amber加离子时的0.0187是怎么来的
     - 2026-10-05-从头推导Hartree-Fock与Kohn-Sham-DFT
     - 2026-09-11-MHC-Class-I-II-HLA-Allele
